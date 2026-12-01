@@ -18,16 +18,34 @@ import projImg7 from "../assets/img/Screenshot 2026-11-27 182819.png";
 export const Projects = () => {
   const projects = [
     {
-      title: "Booki",
-      description: "Création de la page d'accueil de l'agence de voyage Booki",
-      imgURL: projImg1,
+      title: "Moviepedia",
+      description:
+        "Création d'une page web dynamique qui ressence les dernières sorties de films ainsi que leur note.",
+      imgURL: projImg7,
+      link: "https://zaza28.github.io/MovieApp",
     },
     {
-      title: "OhMyFood",
+      title: "Argent Bank",
       description:
-        "Amélioration de l'interface du site mobile OhMyFood avec des animations",
-      imgURL: projImg2,
-      link: "https://zaza28.github.io/ProjetAnimation4/",
+        "Implémentation du front-end de l'application bancaire Argent Bank avec React et Redux",
+      imgURL: projImg5,
+      link: "https://github.com/Zaza28/Projet11",
+    },
+
+    {
+      title: "Kasa",
+      description:
+        "Création de l'application web de location immobilière Kasa avec React",
+      imgURL: projImg4,
+      link: "https://github.com/Zaza28/Projet8",
+    },
+
+    {
+      title: "Sophie Bluel",
+      description:
+        "Création d'une page web dynamique pour le site internet d'une architecte d'intérieur Sophie Bluel",
+      imgURL: projImg6,
+      link: "https://github.com/Zaza28/Projet6b",
     },
     {
       title: "Nina Carducci",
@@ -37,55 +55,34 @@ export const Projects = () => {
       link: "https://zaza28.github.io/ninacarducci/",
     },
     {
-      title: "Kasa",
-      description:
-        "Création de l'application web de location immobilière Kasa avec React",
-      imgURL: projImg4,
-      link: "https://github.com/Zaza28/Projet8",
+      title: "Booki",
+      description: "Création de la page d'accueil de l'agence de voyage Booki",
+      imgURL: projImg1,
+      link: "https://zaza28.github.io/booki/",
     },
     {
-      title: "Argent Bank",
+      title: "OhMyFood",
       description:
-        "Implémentation du front-end de l'application bancaire Argent Bank avec React et Redux",
-      imgURL: projImg5,
-      link: "https://github.com/Zaza28/Projet11",
-    },
-    {
-      title: "Sophie Bluel",
-      description:
-        "Création d'une page web dynamique pour le site internet d'une architecte d'intérieur Sophie Bluel",
-      imgURL: projImg6,
-      link: "https://github.com/Zaza28/Projet6b",
-    },
-    {
-      title: "Movie App",
-      description:
-        "Création d'une page web dynamique qui ressence les dernières sorties de films ainsi que leur note.",
-      imgURL: projImg7,
-      link: "https://zaza28.github.io/MovieApp",
+        "Amélioration de l'interface du site mobile OhMyFood avec des animations",
+      imgURL: projImg2,
+      link: "https://zaza28.github.io/ProjetAnimation4/",
     },
   ];
 
   return (
     <section className="project" id="project">
       <Container>
-        <Row>
-          <Col>
-            <TabContainer id="projects-tabs" defaultActiveKey="first">
-              <h2>Projects</h2>
-              <p>Mes projets de développement front-end.</p>
-              <TabContent>
-                <TabPane eventKey="first">
-                  <Row>
-                    {projects.map((project, index) => {
-                      return <ProjectCard key={index} {...project} />;
-                    })}
-                  </Row>
-                </TabPane>
-              </TabContent>
-            </TabContainer>
-          </Col>
-        </Row>
+        <TabContainer id="projects-tabs" defaultActiveKey="first">
+          <h2>Projects</h2>
+          <p>Mes projets de développement front-end.</p>
+          <TabContent>
+            <TabPane eventKey="first" className="projects-list">
+              {projects.map((project, index) => {
+                return <ProjectCard key={index} {...project} />;
+              })}
+            </TabPane>
+          </TabContent>
+        </TabContainer>
       </Container>
     </section>
   );

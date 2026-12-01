@@ -433,9 +433,30 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 /******* PROJECTS CSS **********/
 
 .project {
+  display: flex;
   padding: 80px 0;
-  position: relative;
   background-color: #ffd9f8;
+}
+.project .tab-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* aligne les cards à gauche */
+  gap: 40px; /* espace entre chaque card */
+}
+.proj-card {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 100px;
+  width: 100%;
+  max-width: 1100px; /* évite que ça s'étire trop */
+  margin: 0; /* aligné à gauche */
+}
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
 }
 .project h2 {
   font-size: 45px;
@@ -461,17 +482,19 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   border-radius: 0 55px 55px 0;
 }
 .proj-imgbx {
+  display: flex;
   position: relative;
-  border-radius: 30px;
-  overflow: hidden;
-  margin-bottom: 24px;
-  width: 100%;
+  flex: 0 0 45%; /* largeur fixe ~45% */
   height: 300px;
+  border-radius: 25px;
+  overflow: hidden;
+  margin-bottom: 100px;
 }
 
 .image-projet-bx {
   width: 100%;
   height: 100%;
+  gap: 100px;
   object-fit: cover;
   object-position: top;
 }
@@ -481,6 +504,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   background: #e30da3;
   opacity: 0.85;
   position: absolute;
+  inset: 0;
   width: 100%;
   height: 0;
   transition: 0.4s ease-in-out;
@@ -507,6 +531,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   font-weight: 700;
   letter-spacing: 0.8px;
   line-height: 1.1em;
+  color: #fff;
 }
 .proj-txtx span {
   font-style: italic;
@@ -522,6 +547,43 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   color: #fff;
   font-weight: 700;
   padding: 15px;
+}
+.proj-desc {
+  flex: 1; /* prend le reste de la largeur */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centre verticalement le texte */
+  align-items: flex-start; /* aligne à gauche */
+  text-align: left;
+  color: #e30da3;
+}
+
+.proj-desc h4 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #e30da3;
+}
+
+.proj-desc p {
+  font-size: 17px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  color: #4a4a4a;
+}
+
+.lien-projet {
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: 50px;
+  background: #e30da3;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+.lien-projet:hover {
+  background: #b30a7d;
+  color: #fff;
 }
 /*********** CONTACT FORM ************/
 .contact {
