@@ -1,7 +1,7 @@
 {
   "name": "Projet12-main",
   "version": "0.1.0",
-  "homepage": "https://github.com/zaza28/zpf",
+  "homepage": "https://zaza28.github.io/zpf/",
   "private": true,
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^6.6.0",
