@@ -437,36 +437,67 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   padding: 80px 0;
   background-color: #ffd9f8;
 }
+.project .container {
+  max-width: 100% !important;
+  width: 100%;
+  padding-left: 50px;
+  padding-right: 50px;
+  margin: 0;
+}
+
 .project .tab-content {
   display: flex;
   flex-direction: column;
-  align-items: flex-start; /* aligne les cards à gauche */
-  gap: 40px; /* espace entre chaque card */
 }
+
 .proj-card {
   display: flex;
-  flex-direction: row;
+  justify-content: center;
   align-items: stretch;
-  gap: 100px;
-  width: 100%;
+  background-color: #ffd9f8;
+  box-shadow: 1px -2px 56px 2px #f6f5f6;
+  -webkit-box-shadow: 1px -2px 56px 2px #fffafe;
+  -moz-box-shadow: 1px -2px 56px 2px #f7edf6;
+  gap: 70px;
+  width: 75%;
   max-width: 1100px; /* évite que ça s'étire trop */
-  margin: 0; /* aligné à gauche */
+  margin-bottom: 35px;
 }
+
 .projects-list {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 40px;
 }
+/* Carte impaire : collée à gauche */
+.proj-card:nth-child(odd) {
+  margin-right: auto; /* pousse la carte vers la gauche */
+  margin-left: 0;
+  flex-direction: row;
+}
+
+/* Carte paire : collée à droite */
+.proj-card:nth-child(even) {
+  margin-left: auto; /* pousse la carte vers la droite */
+  margin-right: 0;
+  flex-direction: row-reverse;
+}
+
 .project h2 {
-  font-size: 45px;
-  color: #e30da3;
+  font-size: 55px;
   font-weight: 700;
+  color: #e791e2;
   text-align: center;
 }
 .project p {
-  color: #e30da3;
+  color: #f09eec;
   font-size: 20px;
+  margin: 14px 0 75px 0;
+  font-size: 22px;
+  letter-spacing: 0.8px;
+  line-height: 1.5rem;
+  margin: 14px 0 75px 0;
+  text-align: center;
+  font-style: normal;
 }
 
 .nav-link#projects-tabs-tab-first {
@@ -483,106 +514,82 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 }
 .proj-imgbx {
   display: flex;
-  position: relative;
+  margin: 20px;
   flex: 0 0 45%; /* largeur fixe ~45% */
   height: 300px;
   border-radius: 25px;
   overflow: hidden;
-  margin-bottom: 100px;
 }
 
 .image-projet-bx {
   width: 100%;
   height: 100%;
-  gap: 100px;
   object-fit: cover;
   object-position: top;
 }
 
-.proj-imgbx::before {
-  content: "";
-  background: #e30da3;
-  opacity: 0.85;
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 0;
-  transition: 0.4s ease-in-out;
-}
-.proj-imgbx:hover::before {
-  height: 100%;
-}
-.proj-txtx {
-  position: absolute;
-  text-align: center;
-  top: 65%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  transition: 0.5s ease-in-out;
-  opacity: 0;
-  width: 100%;
-}
-.proj-imgbx:hover .proj-txtx {
-  top: 50%;
-  opacity: 1;
-}
-.proj-txtx h4 {
-  font-size: 30px;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  line-height: 1.1em;
-  color: #fff;
-}
-.proj-txtx span {
-  font-style: italic;
-  font-weight: 400;
-  font-size: 15px;
-  letter-spacing: 0.8px;
-  text-align: center;
-  padding: 20px;
-}
-
-.proj-txtx a {
-  text-decoration: none;
-  color: #fff;
-  font-weight: 700;
-  padding: 15px;
-}
 .proj-desc {
   flex: 1; /* prend le reste de la largeur */
   display: flex;
   flex-direction: column;
-  justify-content: center; /* centre verticalement le texte */
-  align-items: flex-start; /* aligne à gauche */
-  text-align: left;
-  color: #e30da3;
+  justify-content: center;
+  margin: 10px;
 }
 
 .proj-desc h4 {
+  display: flex;
+  justify-content: flex-start;
+  letter-spacing: 15px;
+  text-transform: uppercase;
   font-size: 28px;
-  font-weight: 700;
-  margin-bottom: 12px;
-  color: #e30da3;
+  font-weight: bolder;
+  color: #7c4c8c;
+  margin-bottom: 30px;
+}
+.proj-card:nth-child(odd) .proj-desc h4 {
+  justify-content: flex-start;
+  margin-right: 30px;
+}
+
+.proj-card:nth-child(even) .proj-desc h4 {
+  justify-content: flex-end;
+  margin-left: 30px;
 }
 
 .proj-desc p {
+  display: flex;
+  text-align: left;
   font-size: 17px;
   line-height: 1.5;
-  margin-bottom: 20px;
   color: #4a4a4a;
 }
+.link-proj-parent {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
 
+.proj-card:nth-child(odd) .link-proj-parent {
+  justify-content: flex-end;
+  margin-right: 30px;
+}
+
+.proj-card:nth-child(even) .link-proj-parent {
+  justify-content: flex-start;
+  margin-left: 30px;
+}
 .lien-projet {
   text-decoration: none;
   font-weight: 700;
   padding: 10px 22px;
   border-radius: 50px;
-  background: #e30da3;
+  background: #7c4c8c;
   color: #fff;
   transition: background 0.3s ease;
 }
+
 .lien-projet:hover {
-  background: #b30a7d;
+  background: #e171be;
   color: #fff;
 }
 /*********** CONTACT FORM ************/
