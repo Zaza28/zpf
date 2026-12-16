@@ -1,20 +1,22 @@
 {
   "files": {
-    "main.css": "/zpf/static/css/main.d756c83a.css",
-    "main.js": "/zpf/static/js/main.a668b123.js",
+    "main.css": "/zpf/static/css/main.ff5c7e58.css",
+    "main.js": "/zpf/static/js/main.ac61764f.js",
     "static/js/453.1790e2e2.chunk.js": "/zpf/static/js/453.1790e2e2.chunk.js",
     "static/media/projet-img.png": "/zpf/static/media/projet-img.fa6d2b92d91a7f14f301.png",
     "static/media/projet-img6.png": "/zpf/static/media/projet-img6.61d95647b15ea51fbbb9.png",
     "static/media/project-img4.png": "/zpf/static/media/project-img4.6df6a6fc838eb05db959.png",
     "static/media/Screenshot 2026-11-27 182819.png": "/zpf/static/media/Screenshot 2026-11-27 182819.c2371c588ee06cfd64ea.png",
+    "static/media/yogaApp-img1.png": "/zpf/static/media/yogaApp-img1.b4f12012f71bb91438dd.png",
     "static/media/40_2.jpg": "/zpf/static/media/40_2.741ef8540372de49b722.jpg",
-    "static/media/project-img2.png": "/zpf/static/media/project-img2.f58733aeb84191984451.png",
-    "static/media/project-img1.png": "/zpf/static/media/project-img1.bf755624d9c652df77ad.png",
+    "static/media/yogaApp-img2.png": "/zpf/static/media/yogaApp-img2.a37939eeb95baacf6915.png",
     "static/media/project-img5.png": "/zpf/static/media/project-img5.129a5b30ce8674584219.png",
     "static/media/CentraNo2-Bold.ttf": "/zpf/static/media/CentraNo2-Bold.2faff7f7d3fc92a2fcd9.ttf",
     "static/media/CentraNo2-Medium.ttf": "/zpf/static/media/CentraNo2-Medium.f94be5b326d78bb32b95.ttf",
     "static/media/CentraNo2-Book.ttf": "/zpf/static/media/CentraNo2-Book.2b143fa4b734a3584043.ttf",
+    "static/media/quizz-app1.png": "/zpf/static/media/quizz-app1.88e01d7989aae1346aab.png",
     "static/media/ZAÏNEB-logo.png": "/zpf/static/media/ZAÏNEB-logo.516ed6cf67709ca8f1a7.png",
+    "static/media/todolist.png": "/zpf/static/media/todolist.843c2e0724fa693d3d68.png",
     "static/media/revicons.eot": "/zpf/static/media/revicons.a77de540a38981833f9e.eot",
     "static/media/revicons.ttf": "/zpf/static/media/revicons.57fd05d4ae650374c8de.ttf",
     "static/media/react-svgrepo-com.svg": "/zpf/static/media/react-svgrepo-com.598d90dd4f36234e376cbc6ccd571550.svg",
@@ -27,12 +29,12 @@
     "static/media/javascript-logo.svg": "/zpf/static/media/javascript-logo.7bb08cdbe94fc2dfc1b51be8c2dae551.svg",
     "static/media/css-logo.svg": "/zpf/static/media/css-logo.cce1e71a67427e01caedeed1b01d4efa.svg",
     "static/media/html-logo.svg": "/zpf/static/media/html-logo.0c8899975fbb5345002df9b408db0cc0.svg",
-    "main.d756c83a.css.map": "/zpf/static/css/main.d756c83a.css.map",
-    "main.a668b123.js.map": "/zpf/static/js/main.a668b123.js.map",
+    "main.ff5c7e58.css.map": "/zpf/static/css/main.ff5c7e58.css.map",
+    "main.ac61764f.js.map": "/zpf/static/js/main.ac61764f.js.map",
     "453.1790e2e2.chunk.js.map": "/zpf/static/js/453.1790e2e2.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d756c83a.css",
-    "static/js/main.a668b123.js"
+    "static/css/main.ff5c7e58.css",
+    "static/js/main.ac61764f.js"
   ]
 }
