@@ -915,7 +915,7 @@ button:focus {
     font-size: 4rem;
     line-height: 0.9;
     font-weight: bolder;
-    -webkit-text-stroke: 3px rgba(254, 254, 254, 0.69);
+    -webkit-text-stroke: 3px rgb(254, 254, 254);
   }
 
   .banner p {
@@ -934,11 +934,11 @@ button:focus {
   .banner button svg {
     font-size: 25px;
     margin-left: 10px;
-    transition: 0.1s ease-in-out;
+    transition: 0.2s ease-in-out;
     line-height: 1;
   }
   .banner button:hover svg {
-    margin-left: 25px;
+    margin-left: 35px;
   }
 
   /***********SKILLS***********/
