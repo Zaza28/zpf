@@ -62,8 +62,6 @@ nav.navbar {
 }
 nav.navbar.scrolled {
   padding: 0px 0;
-  /* background-color: transparent; */
-
   background-color: rgba(245, 158, 210, 0.35);
   color: #fff;
   border: 1 px solid rgba(245, 158, 210, 0.35);
@@ -76,8 +74,9 @@ nav.navbar a.navbar-brand {
 }
 .logo-navbar {
   background: none;
-  width: 90%;
-  margin-bottom: 6px;
+  height: 28px;
+  width: 75%;
+  margin-bottom: 3px;
   margin-left: 0px;
   color: #fff;
 }
@@ -128,7 +127,6 @@ span.navbar-text.hover {
 .social-icon a {
   width: 42px;
   height: 42px;
-  /* background: rgba(217, 217, 217, 0.1); */
   display: inline-flex;
   border-radius: 50%;
   margin-right: 15px;
@@ -168,7 +166,7 @@ span.navbar-text.hover {
   font-weight: 700;
   color: #fff;
   border: 1px solid #fff;
-  padding: 18px 34px;
+  padding: 15px 34px;
   font-size: 18px;
   margin-left: 18px;
   position: relative;
@@ -196,6 +194,9 @@ span.navbar-text.hover {
   width: 100%;
   height: 100%;
   position: absolute;
+}
+nav.navbar .navbar-toggler {
+  border-color: white;
 }
 nav.navbar .navbar-toggler:active,
 nav.navbar .navbar-toggler:focus {
@@ -234,14 +235,16 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon:after {
   background-color: #fff;
   height: 2px;
 }
+
 nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon:before {
   transform: translateY(8px) rotate(-45deg);
   background-color: #fff;
   height: 2px;
 }
 nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
-  border-color: transparent;
+  border-color: white;
 }
+
 .basic-navbar-nav {
   background-color: transparent;
 }
@@ -273,42 +276,44 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 .banner-intro .col {
   display: flex;
   flex-direction: column;
-  align-items: flex-start; /* aligne titre, p et bouton à gauche */
+  align-items: flex-start;
   text-align: left;
 }
 .banner h1,
-.bbh-bartle-regular {
+.shrikhand-regular {
   display: flex;
-  flex-direction: column; /* empile BIEN / VENUE */
-  align-items: flex-start; /* aligne les deux mots à gauche */
+  flex-direction: column;
+  align-items: flex-start;
   font-weight: 400;
-  line-height: 0.9; /* rapproche les lignes */
+  line-height: 0.9;
+  letter-spacing: 10px;
   margin-bottom: 20px;
   font-style: normal;
   color: #760b76;
-  font-family: "BBH Bartle", sans-serif;
   text-align: left;
+  font-family: "Shrikhand", serif;
+  font-style: normal;
 }
 .title-line {
   font-size: clamp(8rem, 12vw, 6rem);
-  color: white;
-  -webkit-text-stroke: 3px rgba(193, 27, 102, 0.316);
+  color: rgb(193, 27, 102);
+  -webkit-text-stroke: 8px rgb(255, 255, 255);
 }
 
 .banner p {
-  color: #ee6ab7;
-  -webkit-text-stroke: 3px rgba(241, 121, 175, 0.285);
+  color: rgb(193, 27, 102);
+  -webkit-text-stroke: 1px rgb(193, 27, 102, 0.756);
   font-size: 45px;
   font-weight: 700;
   line-height: 1.5em;
   width: 100%;
   text-align: left;
-  margin-bottom: 65px;
+  margin-bottom: 40px;
 }
 .banner button {
-  color: rgba(236, 27, 163, 0.471);
+  color: rgba(236, 27, 163, 0.721);
   background: none;
-  border: 3px solid rgba(255, 55, 185, 0.537);
+  border: 3px solid rgba(236, 27, 163, 0.721);
   padding: 10px;
   font-weight: 700;
   font-size: 25px;
@@ -326,31 +331,11 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 }
 .banner button:hover svg {
   margin-left: 25px;
-  color: rgb(255, 55, 185, 0.703);
+  color: rgb(193, 27, 102, 0.756);
 }
 .banner button:hover {
-  color: rgba(255, 55, 185, 0.703);
-  border-color: rgba(255, 55, 185, 0.703);
-}
-.banner img {
-  width: 100%;
-  animation: updown 3s linear infinite;
-}
-
-@keyframes updown {
-  0% {
-    transform: translateY(-20px);
-  }
-  50% {
-    transform: translateY(20px);
-  }
-  100% {
-    transform: translateY(-20px);
-  }
-}
-
-.txt-rotate > .wrap {
-  border-right: 0.08em solid #666;
+  color: rgba(193, 27, 102, 0.756);
+  border-color: rgba(193, 27, 102, 0.756);
 }
 
 /****** SKILLS CSS *****/
@@ -379,14 +364,15 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 }
 
 .skills h2 {
-  font-size: 55px;
+  font-size: 65px;
   font-weight: 700;
   color: rgba(236, 27, 163, 0.464);
+  -webkit-text-stroke: 2px #ee6ab7;
 }
 
 .skills p {
   color: rgba(236, 27, 163, 0.464);
-  font-size: 22px;
+  font-size: 32px;
   letter-spacing: 0.8px;
   line-height: 1.5rem;
   margin: 14px 0 75px 0;
@@ -478,14 +464,15 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 }
 
 .project h2 {
-  font-size: 55px;
-  font-weight: 700;
+  font-size: 65px;
   color: #e791e2;
   text-align: center;
+  font-weight: 700;
+  -webkit-text-stroke: 2px #7d39697e;
 }
 .project p {
-  color: #f09eec;
-  font-size: 22px;
+  color: #d78ed4;
+  font-size: 32px;
   letter-spacing: 0.8px;
   line-height: 1.5rem;
   margin: 14px 0px 100px 0px;
@@ -519,6 +506,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   height: 100%;
   object-fit: cover;
   object-position: top;
+  border: 2px solid #fa16ee83;
 }
 
 .proj-desc {
@@ -527,7 +515,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   flex-direction: column;
   justify-content: center;
   background-color: #ffa8e629;
-  border: 1px solid rgba(255, 37, 251, 0.129);
+  border: 2px solid #fa16ee83;
   box-shadow: 1px -2px 56px 2px #f8e8f4;
   -webkit-box-shadow: 1px -2px 56px 2px #f8e8f4;
   -moz-box-shadow: 1px -2px 56px 2px #f8e8f4;
@@ -556,7 +544,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   justify-content: inherit;
   font-size: 28px;
   font-weight: bolder;
-  color: #fa16ee83;
+  color: #8d4a7a;
   margin-bottom: 30px;
   margin-right: 30px;
 }
@@ -567,7 +555,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   justify-content: inherit;
   font-size: 17px;
   line-height: 1.5;
-  color: #d50ccb5c;
+  color: #c963ac;
 }
 .link-proj-parent {
   display: flex;
@@ -600,85 +588,132 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
+  gap: 80px;
   padding: 80px 0;
-  background-color: #151515;
-  color: #ffffff;
+  background-color: rgba(255, 178, 232, 0.341);
   text-align: center;
   min-height: 100vh;
 }
-
+.col-md-6 {
+  width: 60%;
+}
 .contact h2 {
-  font-size: 45px;
+  display: flex;
+  font-size: 65px;
   font-weight: 700;
-  margin-bottom: 30px;
+  color: rgba(236, 27, 163, 0.464);
+  margin: 0;
 }
 
 .contact form {
+  display: flex;
+  flex-direction: row;
   width: 100%;
-  background: #1c1c1c;
-  padding: 40px;
-  border-radius: 16px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-  margin: 0 auto;
+  padding: 50px;
+  margin: 0 auto 20px;
+  background: white;
+  border-radius: 20px;
+  border-left: 1px solid white;
+  border-top: 1px solid white;
+  backdrop-filter: blur(10px);
+  box-shadow: 4px 4px 14px 8px rgba(248, 178, 225, 0.636);
+  text-align: center;
+  position: relative;
 }
 
-.contact form input,
+.contact form input {
+  width: 100%;
+  padding: 13px;
+  margin: 20px 0px;
+  font-size: 14px;
+  background: transparent;
+  border: none;
+  border-radius: 5000px;
+  backdrop-filter: blur(5px);
+  box-shadow: 4px 4px 14px 8px rgba(248, 178, 225, 0.567);
+  color: #7d6476;
+  font-weight: 400;
+  transition: all 0.2s ease-in-out;
+}
 .contact form textarea {
   width: 100%;
-  padding: 12px;
-  margin: 10px 0;
-  background: #2a2a2a;
-  border: 1px solid #444;
-  border-radius: 8px;
-  color: #ffffff;
-  font-size: 16px;
-  transition: border 0.3s ease;
+  padding: 13px;
+  margin: 20px 0;
+  font-size: 14px;
+  background: transparent;
+  border: none;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  box-shadow: 4px 4px 14px 8px rgba(248, 178, 225, 0.567);
+  color: #7d6476;
+  font-weight: 400;
+  transition: all 0.2s ease-in-out;
 }
 
 .contact form input:focus,
 .contact form textarea:focus {
-  border-color: #4a2fbd;
-  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0px 0px 4px 6px #ffa8e673;
 }
 
 .contact form button {
-  background: linear-gradient(90deg, #aa367c, #4a2fbd);
+  background: #f776a1;
   color: #ffffff;
-  font-weight: 700;
-  font-size: 18px;
   padding: 12px 24px;
   border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: background 0.3s ease;
+  border-radius: 32px;
+  transition: all 0.1s ease-in-out;
+  margin: 30px 30px;
+  width: 60%;
+  height: 50px;
+}
+
+.contact form button span {
+  font-size: 20px;
+  font-weight: 600;
+  user-select: none;
 }
 
 .contact form button:hover {
-  background: linear-gradient(90deg, #4a2fbd, #aa367c);
+  opacity: 1;
+  box-shadow:
+    inset -4px -4px 8px rgba(255, 255, 255, 0.5),
+    inset 8px 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+a,
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: #ffa8e6;
 }
 
 .contact .status-message {
-  margin-top: 20px;
   font-size: 16px;
   font-style: italic;
 }
 
 .contact .success {
+  margin-top: 50px;
+  font-size: 16px;
+  font-style: italic;
   color: #4caf50;
 }
 
 .contact .error {
-  color: #f44336;
+  margin-top: 50px;
+  color: #b3271d;
+  font-size: 16px;
+  font-style: italic;
 }
 
 /*****FOOTER ******/
 .footer {
   display: flex;
   padding: 50px 0 30px 15px;
-  /* background-image: url("./assets/img/footer-bg.png"); */
-  background-position: center center;
-  background-size: cover;
-  background-repeat: no-repeat;
+  background-color: #ffa8e6;
   gap: 0;
   text-align: end;
   flex-wrap: wrap;
@@ -687,29 +722,61 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 .logo-footer {
   display: flex;
   justify-content: flex-start;
-  padding-bottom: 30px;
+  background: none;
+  margin-left: 0px;
+  height: 25px;
+  color: #fff;
 }
 
 .footer-info {
   display: flex;
   justify-content: end;
   flex-direction: row;
-  flex-wrap: wrap;
-  text-align: end;
+  flex-wrap: no-wrap;
 }
 .icon-footer {
-  width: 100%;
-  height: 78px;
+  display: inline-block;
+  margin-left: 14px;
 }
 
 .footer-info p {
   padding-top: 10px;
   flex-wrap: nowrap;
   flex-direction: row;
-  font-size: 25px;
+  font-size: 15px;
   white-space: nowrap;
 }
 
+.icon-footer a {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  border-radius: 50%;
+  margin-right: 15px;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+.icon-footer a::before {
+  content: "";
+  width: 42px;
+  height: 42px;
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.35);
+  color: #fff;
+  border: 1 px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 50%;
+  transform: scale(0);
+  transition: 0.3s ease-in-out;
+
+  z-index: -1;
+}
+.icon-footer a:hover {
+  transform: scale(1);
+}
 /*******GLOBAL CSS *****/
 
 .App {
@@ -755,22 +822,31 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 /**********MOBILE************/
 @media (min-width: 320px) and (max-width: 768px) {
   /********NAVBAR****************/
-
+  .navbar .container {
+    background-color: #f36fa4;
+    margin-bottom: 60px;
+    margin-top: 0px;
+  }
   nav.navbar {
+    display: contents;
     padding: 12px 0;
   }
 
   .logo-navbar {
     display: flex;
-    width: 250%;
+    width: 200%;
     margin-left: 20px;
   }
 
   nav.navbar .navbar-nav .nav-link.navbar-link {
-    font-size: 16px;
+    font-size: 15px;
     padding: 0 15px;
+    margin-bottom: 10px;
   }
-
+  nav.navbar .navbar-nav a.nav-link.navbar-link:hover::after {
+    transform: scaleX(0.2);
+    transform-origin: bottom center;
+  }
   .navbar-text {
     justify-content: space-evenly;
     text-align: center;
@@ -783,111 +859,271 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   }
 
   .social-icon a {
-    width: 42px;
+    width: 38px;
     height: 38px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
   }
+  .social-icon a::before {
+    background-color: rgba(255, 255, 255, 0.35);
+    color: #fff;
+    border: 1 px solid rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 50%;
+    transform: scale(0);
+    transition: 0.3s ease-in-out;
+    z-index: -1;
+  }
+  .social-icon a:hover {
+    transform: scale(1);
+    z-index: 0;
+  }
+  .navbar-text button span {
+    z-index: 1;
+  }
+  .navbar-text button::before {
+    background-color: rgba(255, 255, 255, 0.35);
+    color: #fff;
+    border: 1 px solid rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    left: 0;
+    top: 0;
+    z-index: -2;
+    transition: 0.3s ease-in-out;
+  }
+  .navbar-text button:hover {
+    content: "";
+    z-index: 2;
+    color: #fff;
+  }
+
   /***********BANNER****************/
+
   .banner {
-    padding: 150px 0 60px 0;
-    text-align: center;
+    padding: 50px 0 60px 0;
+    height: 0px;
+  }
+
+  .banner-intro .col {
+    margin-left: 0px;
   }
   .banner .tagline {
     font-size: 15px;
   }
-  .banner h1 {
-    font-size: 25px;
+  .banner h1 span {
+    font-size: 4.5rem;
+    line-height: 0.9;
+    font-weight: bolder;
+    font-family: "Vina Sans", sans-serif;
+    -webkit-text-stroke: 1px rgba(236, 27, 163, 0.69);
   }
 
   .banner p {
-    font-size: 15px;
-    padding-left: 5px;
+    font-size: 1.2rem;
     text-align: justify;
-    color: #dadada;
+    color: rgba(236, 27, 163, 0.69);
+    -webkit-text-stroke: 1px rgba(236, 27, 163, 0.69);
+    margin-bottom: 15px;
   }
   .banner img {
-    width: 90%;
+    width: 100%;
+    object-fit: cover;
   }
   .banner button {
     font-size: 15px;
-    padding-bottom: 20px;
     padding-left: 10px;
   }
+  .banner button svg {
+    font-size: 25px;
+    margin-left: 10px;
+    transition: 0.1s ease-in-out;
+    line-height: 1;
+  }
+  .banner button:hover svg {
+    margin-left: 25px;
+    color: rgb(255, 55, 185, 0.703);
+  }
+  .banner button:hover {
+    color: rgba(255, 55, 185, 0.703);
+    border-color: rgba(255, 55, 185, 0.703);
+  }
   /***********SKILLS***********/
-  .skill h2 {
-    font-size: 36px;
-  }
-  .description-skill {
-    font-size: 15px;
-    white-space: nowrap;
-  }
-  .skill p {
-    font-size: 25px;
-  }
-
-  /*********PROJECTS**************/
-
-  .project p {
-    font-size: 13px;
-    white-space: nowrap;
-    margin-left: 0;
-    padding-left: 6px;
-  }
-  .project h2 {
-    font-size: 25px;
-  }
-
-  .project .nav.nav-pills .nav-link {
-    padding: 4.5px;
-  }
-  .proj-imgbx {
-    height: 200px;
-  }
-  .proj-imgbx img {
-    width: 100%;
-    object-fit: cover;
-    object-position: top;
-  }
-  .proj-txtx {
+  #skills {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-    align-items: center;
-    gap: 0px;
-    padding-top: 15px;
-  }
-  .proj-txtx h4 {
-    font-size: 20px;
-    padding: 0;
-  }
-  .proj-txtx span {
-    font-size: 12px;
-    text-align: center;
+    flex-direction: row;
+    width: 100%;
     padding: 10px;
   }
-
-  .proj-txtx a {
-    text-decoration: none;
-    color: #fff;
-    font-weight: 700;
+  #skills-container {
+    width: 100%;
+  }
+  .skills h2 {
+    font-size: 65px;
+    -webkit-text-stroke: 3px rgba(233, 107, 189, 0.986);
+  }
+  .description-skill {
+    font-size: 12px;
+    white-space: wrap;
+  }
+  .skill-bx {
+    width: 100%;
+    padding: 0;
   }
 
+  .react-multi-carousel-list {
+    width: 100%;
+    padding: 0px 200px 0px 0px;
+  }
+  .react-multi-carousel-track {
+    display: flex;
+  }
+  .item {
+    margin: 50px;
+  }
+
+  #logo-title {
+    padding-top: 10px;
+  }
+
+  .skill-slider {
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    padding: 100px;
+  }
+
+  .skills-logo {
+    width: 100px;
+    margin: 0;
+    padding: 0;
+  }
+  .skills-slider .react-multiple-carousel__arrow {
+    padding: 5px;
+  }
+  /*********PROJECTS**************/
+  .project .container {
+    padding: 0;
+  }
+  .project h2 {
+    font-size: 65px;
+    -webkit-text-stroke: 3px #fa16ef5f;
+  }
+  .project p {
+    font-size: 18px;
+    white-space: wrap;
+  }
+  .project .tab-content .tab-pane {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+  }
+  .projects-list {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .proj-card {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .proj-card:nth-child(odd) {
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0px 0px 25px 0px;
+  }
+
+  .proj-card:nth-child(even) {
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0px 0px 25px 0px;
+  }
+  .proj-imgbx {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    width: 100%;
+    border: 2px solid #fa16ee83;
+    border-radius: 25px;
+  }
+  .image-projet-bx {
+    height: 300px;
+    object-position: top;
+    object-fit: cover;
+  }
+  .proj-card:nth-child(2n + 1) .proj-desc {
+    text-align: justify;
+  }
+  .proj-desc {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 50px;
+    margin: 0;
+    padding: 10px;
+    border: 2px solid #fa16ee83;
+  }
+  .proj-desc h4 {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin: 0;
+    padding-bottom: 10px;
+  }
+  .proj-desc p {
+    letter-spacing: 0px;
+    font-size: 15px;
+    text-align: justify;
+    justify-content: center;
+    margin: 0;
+  }
+  .lien-projet {
+    font-size: 9px;
+    padding: 8px 8px;
+    margin-top: 15px;
+  }
+  .proj-card:nth-child(2n) .link-proj-parent {
+    justify-content: end;
+  }
   /********CONTACT FORM**********/
+  .contact {
+    gap: 50px;
+  }
+
   .contact form {
-    width: 90%;
+    width: 80%;
     padding: 20px;
   }
   .contact h2 {
-    font-size: 25px;
+    font-size: 35px;
   }
   .contact form input,
   .contact form textarea {
     padding: 10px;
+    font-size: 12px;
   }
 
   .contact form button {
-    font-size: 16px;
-    padding: 10px 20px;
+    margin: 8px 8px;
+    width: 70%;
+    height: 35px;
+    padding: 0;
+  }
+  .contact form button span {
+    font-size: 15px;
   }
 
   /*******FOOTER*********/
@@ -899,11 +1135,11 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     flex-wrap: wrap;
     white-space: wrap;
     width: 100%;
-    padding: 30px 15px;
+    padding: 0px 0px;
   }
 
   .footer-info {
-    padding-bottom: 50px;
+    padding-bottom: 0px;
     display: flex;
     text-align: center;
     align-items: center;
@@ -913,19 +1149,20 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     flex-wrap: wrap;
   }
 
-  .footer-info p {
-    font-size: 15px;
-  }
   .logo-footer {
+    margin-top: 15px;
     padding-bottom: 0px;
     height: 20px;
     justify-content: center;
   }
   .icon-footer {
-    width: 50%;
-    height: 28px;
-    padding-top: 15px;
-    padding-bottom: 35px;
+    width: 40%;
+    height: 18px;
+    margin: 15px;
+  }
+  .footer-info p {
+    font-size: 15px;
+    margin-top: 15px;
   }
 }
 
@@ -933,6 +1170,11 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 @media (min-width: 768px) and (max-width: 1024px) {
   /************NAVBAR************/
+  .navbar .container {
+    width: 100%;
+    max-width: 1024px;
+  }
+
   nav.navbar {
     padding: 16px 0;
   }
@@ -945,6 +1187,11 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   nav.navbar .navbar-nav .nav-link.navbar-link {
     font-size: 18px;
     padding: 0 15px;
+  }
+
+  nav.navbar .navbar-nav a.nav-link.navbar-link:hover::after {
+    transform: scaleX(0.1);
+    transform-origin: bottom center;
   }
 
   .navbar-text {
@@ -964,18 +1211,22 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   }
 
   /**** BANNER *********/
+  .banner .container {
+    margin-bottom: 0px;
+    margin-top: -120px;
+  }
   .banner {
     padding: 200px 0 80px 0;
   }
 
-  .banner h1 {
-    font-size: 30px;
+  .banner h1 span {
+    font-size: 6.5rem;
+    font-family: "BBH Bartle", sans-serif;
   }
 
   .banner p {
-    font-size: 16px;
+    font-size: 25px;
     text-align: justify;
-    padding-right: 20px;
   }
   .img-banner-container {
     display: flex;
@@ -993,22 +1244,31 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     font-size: 15px;
   }
   /****** SKILLS**********/
-  .skill h2 {
-    font-size: 40px;
+  .skills h2 {
+    font-size: 75px;
+    -webkit-text-stroke: 3px rgba(233, 107, 189, 0.986);
   }
 
-  .skill p {
-    font-size: 35px;
+  .skills p {
+    font-size: 25px;
+  }
+  .skill-bx {
+    padding: 50px;
+  }
+  .skills-slider .react-multiple-carousel__arrow {
+    padding: 10px;
   }
 
   /********* PROJECTS**************/
   .project h2 {
-    font-size: 30px;
+    font-size: 70px;
+    -webkit-text-stroke: 3px #fa16ef5f;
   }
 
   .project p {
     display: flex;
-    font-size: 18px;
+    font-size: 25px;
+    color: #fa16ef5f;
     justify-content: center;
     text-align: center;
     margin-left: auto;
@@ -1017,72 +1277,135 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     padding: 8px;
   }
 
-  .proj-txtx {
+  .proj-card {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-    align-items: center;
-    gap: 0px;
-    padding-top: 20px;
-  }
-  .proj-txtx h4 {
-    font-size: 20px;
-    padding-top: 20px;
-  }
-  .proj-txtx span {
-    font-size: 12px;
-    text-align: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
     padding: 10px;
+    gap: 10px;
   }
 
-  .proj-txtx a {
-    text-decoration: none;
-    color: #fff;
-    font-weight: 700;
-    padding-bottom: 35px;
+  .proj-card:nth-child(odd) {
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0px 0px 55px 0px;
+  }
+
+  .proj-card:nth-child(even) {
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0px 0px 55px 0px;
+  }
+  .proj-imgbx {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    width: 100%;
+    border: 2px solid #fa16ee83;
+    border-radius: 25px;
+  }
+  .image-projet-bx {
+    height: 300px;
+    object-position: top;
+    object-fit: cover;
+  }
+  .proj-card:nth-child(2n + 1) .proj-desc {
+    text-align: justify;
+  }
+  .proj-desc {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: start;
+    max-width: 100%;
+    height: 50px;
+    margin: 0;
+    padding: 20px;
+    width: 100%;
+    border: 2px solid #fa16ee83;
+  }
+  .proj-desc h4 {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin: 0;
+    padding-bottom: 10px;
+  }
+  .proj-desc p {
+    letter-spacing: 0px;
+    font-size: 15px;
+    text-align: justify;
+    justify-content: center;
+    margin: 0;
+    color: #c963ac;
+  }
+  .proj-card:nth-child(2n) .link-proj-parent {
+    justify-content: end;
+  }
+  .lien-projet {
+    font-size: 12px;
+    padding: 12px 12px;
+    margin-top: 15px;
   }
   /********CONTACT FORM **********/
+  .contact {
+    gap: 80px;
+  }
   .contact form {
     width: 100%;
-    padding: 30px;
+    padding: 50px;
+  }
+  .col-md-6 {
+    width: 70%;
+  }
+  .contact h2 {
+    font-size: 45px;
   }
 
   .contact form input,
   .contact form textarea {
-    padding: 12px;
+    width: 100%;
+    padding: 13px;
+    font-size: 14px;
+    margin: 20px 0px;
   }
 
   .contact form button {
-    font-size: 18px;
-    padding: 12px 24px;
+    margin: 30px 30px;
+    width: 60%;
+    height: 50px;
+    padding: 0;
   }
-}
-/************FOOTER **************/
-.footer {
-  display: flex;
-  width: 100%;
-  padding-right: 20px;
-  justify-content: space-evenly;
-}
+  .contact form button span {
+    font-size: 19px;
+  }
 
-.footer-info {
-  display: flex;
-  flex-direction: row;
-  text-align: end;
-  white-space: nowrap;
-  padding-bottom: 0px;
-}
+  /************FOOTER **************/
+  .footer {
+    display: flex;
+    width: 100%;
+    padding-right: 20px;
+    justify-content: space-evenly;
+  }
 
-.footer-info p {
-  font-size: 15px;
-}
+  .footer-info {
+    display: flex;
+    flex-direction: row;
+    text-align: end;
+    white-space: nowrap;
+    padding-bottom: 0px;
+  }
 
-.logo-footer {
-  padding-top: 20px;
-  height: 70px;
-}
-.icon-footer {
-  width: 50%;
-  height: 28px;
+  .footer-info p {
+    font-size: 15px;
+  }
+
+  .icon-footer {
+    width: 50%;
+    height: 28px;
+  }
 }

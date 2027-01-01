@@ -26,7 +26,7 @@ export const Footer = () => {
                 <FontAwesomeIcon icon={faGithub} style={{ color: "#fafafa" }} />
               </a>
             </div>
-            <p>CopyRight 2024. All Right Reserved</p>
+            <p>CopyRight 2026. All Right Reserved.</p>
           </Col>
         </Row>
       </Container>

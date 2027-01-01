@@ -95,7 +95,7 @@ export const NavBar = () => {
                     .scrollIntoView({ behavior: "smooth" })
                 }
               >
-                <span>Let's Connect</span>
+                <span>Contact</span>
               </button>
             </span>
           </Navbar.Collapse>

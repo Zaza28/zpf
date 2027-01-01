@@ -22,7 +22,7 @@ export const Projects = () => {
     {
       title: "Moviepedia",
       description:
-        "Création d'une page web dynamique qui récupère et recense les dernières sorties de films, ainsi que leur note, à partir d'une API en ligne.",
+        "Création d'une page web dynamique qui récupère et recense à partir d'une API en ligne les dernières sorties de films, ainsi que leur note.",
       imgURL: projImg7,
       link: "https://zaza28.github.io/MovieApp",
     },
@@ -37,7 +37,7 @@ export const Projects = () => {
       title: "Yoga App",
 
       description:
-        "Création d'une application de yoga qui permet de créer une routine avec des exercices sur mesure et la durée que l'on souhaite. La logique a été principalement créée avec JavaScript.",
+        "Création d'une application de yoga qui permet de créer une routine avec des exercices sur mesure avec la durée que l'on souhaite. La logique a été principalement créée avec JavaScript.",
       imgURL: projImg2,
       projImg22,
       link: "https://zaza28.github.io/YogaApp/",
@@ -45,7 +45,7 @@ export const Projects = () => {
     {
       title: "Quiz App",
       description:
-        "Création d'un quiz de quatre questions qui permet de tester ses connaissances en JavaScript et de donner une note totale des réponses choisies dans le quiz.",
+        "Création avec JavaScript d'un petit quiz de quatre questions qui permettent de tester ses connaissances en JavaScript.",
       imgURL: projImg1,
       link: "https://zaza28.github.io/QuizzApp/",
     },
@@ -60,7 +60,7 @@ export const Projects = () => {
     {
       title: "To Do List",
       description:
-        "Création d'une petite application qui permet de lister nos tâches à faire de la journée. Application créée avec JavaScript.",
+        "Création d'une petite to do list qui permet de lister les tâches à faire de la journée. Application créée avec JavaScript.",
       imgURL: projImg8,
       link: "https://zaza28.github.io/todolist/",
     },

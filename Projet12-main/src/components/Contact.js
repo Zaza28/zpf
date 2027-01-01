@@ -22,12 +22,20 @@ export const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!formDetails.firstName || !formDetails.lastName || !formDetails.email || !formDetails.phone || !formDetails.message) {
-        setStatus({ message: "Veuillez remplir tous les champs.", success: false });
-        return;
-      }
-
-    setButtonText("Envoie...");
+    if (
+      !formDetails.firstName ||
+      !formDetails.lastName ||
+      !formDetails.email ||
+      !formDetails.phone ||
+      !formDetails.message
+    ) {
+      setStatus({
+        message: "Veuillez remplir tous les champs.",
+        success: false,
+      });
+      return;
+    }
+    setButtonText("Send");
     setStatus({ message: "", success: null });
 
     try {
@@ -40,19 +48,18 @@ export const Contact = () => {
       });
 
       if (response.ok) {
-        setButtonText("Envoyé");
+        setButtonText("Sent");
         setStatus({ message: "Message envoyé avec succès !", success: true });
-           
         setTimeout(() => {
-            setFormDetails(formInitialDetails);
-            setStatus({ message: "", success: null }); 
-          }, 3000);
+          setFormDetails(formInitialDetails);
+          setStatus({ message: "", success: null });
+          setButtonText("Send");
+        }, 3000);
       } else {
         setButtonText("Réessayer");
         setStatus({ message: "Échec de l'envoi du message.", success: false });
         setFormDetails(formInitialDetails);
-     
-    }
+      }
     } catch (error) {
       setButtonText("Réessayer");
       setStatus({ message: "Une erreur s'est produite.", success: false });
@@ -62,10 +69,10 @@ export const Contact = () => {
 
   return (
     <section className="contact" id="contact">
+      <h2>Me Contacter</h2>
       <Container>
         <Row className="align-items-center justify-content-center">
           <Col md={6}>
-            <h2>Let's Connect</h2>
             <form onSubmit={handleSubmit}>
               <Row>
                 <Col sm={6} className="half-width-col">
@@ -112,13 +119,9 @@ export const Contact = () => {
                   </button>
                 </Col>
                 {status.message && (
-                  <Col>
-                    <p
-                      className={status.success === false ? "error" : "success"}
-                    >
-                      {status.message}
-                    </p>
-                  </Col>
+                  <p className={status.success === false ? "error" : "success"}>
+                    {status.message}
+                  </p>
                 )}
               </Row>
             </form>
