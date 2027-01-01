@@ -1052,7 +1052,6 @@ button:focus {
     justify-content: center;
     margin: 0;
     width: 100%;
-    border: 2px solid #fa16ee83;
     border-radius: 25px;
   }
   .image-projet-bx {
@@ -1070,7 +1069,6 @@ button:focus {
     height: 50px;
     margin: 0;
     padding: 10px;
-    border: 2px solid #fa16ee83;
   }
   .proj-desc h4 {
     font-size: 25px;
@@ -1303,7 +1301,6 @@ button:focus {
     justify-content: center;
     margin: 0;
     width: 100%;
-    border: 2px solid #fa16ee83;
     border-radius: 25px;
   }
   .image-projet-bx {
@@ -1324,7 +1321,6 @@ button:focus {
     margin: 0;
     padding: 20px;
     width: 100%;
-    border: 2px solid #fa16ee83;
   }
   .proj-desc h4 {
     font-size: 25px;
